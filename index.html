@@ -100,13 +100,13 @@ nav b{font:700 24px Gabarito,sans-serif;margin-right:auto}nav a{min-height:44px;
 
 <style>
 .ask{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:32px 64px}form{display:grid;gap:14px}form label{font-weight:600;display:grid;gap:6px}form input,form select{font:16px Figtree,sans-serif;height:50px;padding:0 14px;border:2px solid var(--ink);border-radius:12px;background:var(--panel);color:var(--ink);width:100%}#msg{margin:0;font-weight:600}#msg:empty{display:none}
-footer{background:var(--deep);color:var(--onDeep);padding:28px max(5vw,16px);display:flex;flex-wrap:wrap;gap:8px 28px}footer b{font:700 20px Gabarito,sans-serif;margin-right:auto}
+footer{background:var(--deep);color:var(--onDeep);padding:28px max(5vw,16px);display:flex;flex-wrap:wrap;gap:8px 28px}footer a{min-height:44px;display:inline-flex;align-items:center}footer b{font:700 20px Gabarito,sans-serif;margin-right:auto}
 </style>
 <section class="band" id="pilot"><div class="in ask"><div><h2>Ask for a pilot place</h2><p>Tell us about your salon. We'll reply to arrange a short call about your no-shows and cancellation policy.</p><p>You don't pay anything to ask.</p></div>
 <form id="f" name="pilot" method="POST" data-netlify="true" netlify-honeypot="website"><input type="hidden" name="form-name" value="pilot"><p hidden><label for="hp">Leave this empty<input id="hp" name="website" tabindex="-1" autocomplete="off"></label></p><label for="who">Your name<input id="who" name="name" autocomplete="name" required></label><label for="em">Email<input id="em" name="email" type="email" autocomplete="email" required></label><label for="sal">Salon name<input id="sal" name="salon" autocomplete="organization" required></label>
 <label for="ns">No-shows in a typical week<select id="ns" name="no_shows"><option>1 or 2</option><option>3 to 5</option><option>More than 5</option><option>Not sure</option></select></label>
-<button class="btn">Send request</button><p id="msg" role="status"></p></form></div></section>
-<footer><b>Paywalley</b><a href="#how">How it works</a><a href="#price">Pricing</a><a href="#pilot">Ask for a pilot</a></footer>
+<p class="note" style="margin:0">We use these details to reply to you and plan the pilot. Read our <a href="privacy.html">privacy policy</a>.</p><button class="btn">Send request</button><p id="msg" role="status"></p></form></div></section>
+<footer><b>Paywalley</b><a href="#how">How it works</a><a href="#price">Pricing</a><a href="#pilot">Ask for a pilot</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refunds.html">Refunds</a></footer>
 
 <script>
 {

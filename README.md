@@ -12,5 +12,6 @@ One-page website offering booking deposits to salons. Plain HTML, with no build 
 
 ## Before going live
 
-- Add a privacy policy and a contact address.
+- Fill in every yellow `<mark>` in `privacy.html`, `terms.html` and `refunds.html`: legal name, address, contact email, governing law.
+- Have a lawyer review the policies.
 - Do not charge customers until deposits, reminders and refunds are built.
