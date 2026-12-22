@@ -5,7 +5,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system
 header{background:var(--top);padding:14px max(5vw,16px) clamp(28px,5vw,56px)}
 header>*,main{max-width:760px;margin-inline:auto}
 h1,h2,.home{font-family:Gabarito,system-ui,sans-serif;line-height:1.1}
-.home{display:flex;align-items:center;min-height:44px;font-size:24px;font-weight:700;text-decoration:none}
+.home{display:flex;gap:10px;align-items:center;min-height:44px;font-size:24px;font-weight:700;text-decoration:none}
 h1{font-size:clamp(36px,5vw,48px);margin-block:28px 8px}h2{font-size:24px;margin:36px 0 8px}
 header p{margin-block:0}main{padding:8px 16px 56px}main p,main ul{margin:0 0 14px}li{margin-bottom:6px}a{color:inherit}
 mark{background:#ffd34d;color:#3b0b1d;padding:1px 6px;border-radius:4px}
